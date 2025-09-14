@@ -1,0 +1,86 @@
+[
+  {
+    "file": "стаття 1.txt",
+    "pattern_type": "existing",
+    "pattern": "алгоритмів пошуку",
+    "algorithm": "Boyer-Moore (Horspool)",
+    "avg_time_s": 0.0001949443800000239
+  },
+  {
+    "file": "стаття 1.txt",
+    "pattern_type": "existing",
+    "pattern": "алгоритмів пошуку",
+    "algorithm": "Knuth-Morris-Pratt",
+    "avg_time_s": 0.0003625437199999837
+  },
+  {
+    "file": "стаття 1.txt",
+    "pattern_type": "existing",
+    "pattern": "алгоритмів пошуку",
+    "algorithm": "Rabin-Karp",
+    "avg_time_s": 0.0008906594599999806
+  },
+  {
+    "file": "стаття 1.txt",
+    "pattern_type": "missing",
+    "pattern": "несуществующий шаблон 123",
+    "algorithm": "Boyer-Moore (Horspool)",
+    "avg_time_s": 0.00018316158499999348
+  },
+  {
+    "file": "стаття 1.txt",
+    "pattern_type": "missing",
+    "pattern": "несуществующий шаблон 123",
+    "algorithm": "Knuth-Morris-Pratt",
+    "avg_time_s": 0.00045976521500001866
+  },
+  {
+    "file": "стаття 1.txt",
+    "pattern_type": "missing",
+    "pattern": "несуществующий шаблон 123",
+    "algorithm": "Rabin-Karp",
+    "avg_time_s": 0.0010952865150000335
+  },
+  {
+    "file": "стаття 2.txt",
+    "pattern_type": "existing",
+    "pattern": "рекомендаційної системи",
+    "algorithm": "Boyer-Moore (Horspool)",
+    "avg_time_s": 4.671702499997821e-05
+  },
+  {
+    "file": "стаття 2.txt",
+    "pattern_type": "existing",
+    "pattern": "рекомендаційної системи",
+    "algorithm": "Knuth-Morris-Pratt",
+    "avg_time_s": 1.28778400000229e-05
+  },
+  {
+    "file": "стаття 2.txt",
+    "pattern_type": "existing",
+    "pattern": "рекомендаційної системи",
+    "algorithm": "Rabin-Karp",
+    "avg_time_s": 2.3855495000013605e-05
+  },
+  {
+    "file": "стаття 2.txt",
+    "pattern_type": "missing",
+    "pattern": "вигаданий запит 987",
+    "algorithm": "Boyer-Moore (Horspool)",
+    "avg_time_s": 6.0898874999999464e-05
+  },
+  {
+    "file": "стаття 2.txt",
+    "pattern_type": "missing",
+    "pattern": "вигаданий запит 987",
+    "algorithm": "Knuth-Morris-Pratt",
+    "avg_time_s": 0.00013025011999999946
+  },
+  {
+    "file": "стаття 2.txt",
+    "pattern_type": "missing",
+    "pattern": "вигаданий запит 987",
+    "algorithm": "Rabin-Karp",
+    "avg_time_s": 0.0003354386450000035
+  }
+]
